@@ -1,122 +1,188 @@
-<!doctype html>
+!doctype html>
 <html lang="bn">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>পাশে আছি ডট কম | অনলাইন শপ</title>
 <style>
-:root{--green:#078b52;--dark:#12352a;--soft:#f3f8f5;--line:#e2ebe5}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;color:#24332b;background:#f7faf8}
-header{background:white;position:sticky;top:0;z-index:5;box-shadow:0 2px 14px #153b2910}
-.top{background:var(--green);color:white;text-align:center;padding:7px;font-size:13px}
-.nav{max-width:1100px;margin:auto;padding:14px 18px;display:flex;align-items:center;gap:15px}
-.brand{font-size:22px;font-weight:900;color:var(--green);white-space:nowrap}.brand small{display:block;font-size:10px;color:#718078;font-weight:500}
-.search{flex:1;display:flex}.search input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px 0 0 10px;font-size:15px}.search button,.btn{background:var(--green);color:white;border:0;padding:11px 16px;border-radius:0 10px 10px 0;font-weight:700;cursor:pointer}
-.nav button.secondary{border:1px solid var(--line);background:white;color:var(--dark);border-radius:10px;padding:10px 13px;cursor:pointer}
-main{max-width:1100px;margin:24px auto;padding:0 18px}
-.hero{background:linear-gradient(120deg,#e0f5e9,#f7fff9);border:1px solid #d4eddd;border-radius:18px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.hero h1{margin:0 0 10px;font-size:clamp(25px,4vw,38px);color:var(--dark)}.hero p{margin:0 0 18px;color:#587065}.hero .btn{border-radius:10px}
-.hero-icon{font-size:76px}
-.section-head{display:flex;justify-content:space-between;align-items:center;margin:28px 0 14px}.section-head h2{margin:0;font-size:22px}
-.categories{display:flex;gap:10px;flex-wrap:wrap}.chip{background:white;border:1px solid var(--line);padding:9px 14px;border-radius:999px;cursor:pointer}.chip.active{background:var(--green);color:white}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.card{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden}.photo{height:145px;background:#edf6f0;display:grid;place-items:center;font-size:54px}.info{padding:13px}.info h3{font-size:16px;margin:0 0 7px}.price{font-weight:800;color:var(--green);margin:7px 0 11px}.info button{width:100%;border-radius:9px}
-.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:20px}.panel h2{margin:0 0 14px;font-size:20px}
-input,textarea,select{font:inherit}.field{display:grid;gap:6px;margin:10px 0}.field input,.field textarea,.field select{width:100%;padding:11px;border:1px solid #d8e4dc;border-radius:9px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.cartline{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;gap:10px}.muted{color:#738078;font-size:13px}
-.hidden{display:none!important}.admin{border-top:1px dashed var(--line);margin-top:24px;padding-top:20px}
-footer{text-align:center;color:#708078;padding:30px 15px}
-@media(max-width:760px){.products{grid-template-columns:repeat(2,1fr)}.hero{padding:22px}.hero-icon{font-size:50px}.nav{flex-wrap:wrap}.search{order:3;flex-basis:100%}.brand{flex:1}}
-@media(max-width:420px){.products{gap:9px}.photo{height:115px}.info{padding:10px}.info h3{font-size:14px}.row{grid-template-columns:1fr}}
+:root{--green:#078b52;--dark:#12352a;--soft:#f3f8f5;--line:#e2ebe5;--ink:#24332b}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;color:var(--ink);background:#f7faf8}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer;border:0;border-radius:10px;padding:11px 16px;background:var(--green);color:#fff;font-weight:700}
+button.secondary{background:#e7f2eb;color:var(--dark)}
+button.danger{background:#b42318}
+a{color:inherit}
+header{background:var(--dark);color:white;padding:12px 4%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:22px;font-weight:800}
+header small{display:block;color:#d5e8dc}
+.topline{text-align:center;background:#e4f4e9;color:#155c3b;padding:8px;font-size:14px}
+nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+nav button{background:#ffffff1c}
+main{max-width:1100px;margin:auto;padding:20px 16px}
+.hero{background:linear-gradient(120deg,#e4f5eb,#f8fcf9);border:1px solid var(--line);border-radius:20px;padding:34px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.hero h1{font-size:clamp(27px,5vw,42px);color:var(--dark);margin:0 0 10px}
+.hero p{margin:0 0 18px;line-height:1.7}
+.heroArt{font-size:76px}
+.sectionHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:28px 0 14px}
+.sectionHead h2{margin:0;color:var(--dark)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{background:#e8f1eb;color:var(--dark)}
+.filters button.active{background:var(--green);color:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.product{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.product img{width:100%;height:155px;object-fit:cover;background:#edf4ef}
+.product .placeholder{height:155px;display:grid;place-items:center;font-size:55px;background:#edf4ef}
+.productInfo{padding:13px}
+.productInfo h3{margin:0 0 7px;font-size:17px}
+.price{font-weight:800;color:var(--green);margin:7px 0 12px}
+.productInfo button{width:100%}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;margin-top:22px}
+.panel h2,.panel h3{color:var(--dark);margin-top:0}
+.cartLine{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:10px 0;align-items:center}
+.cartLine:last-child{border:0}
+.cartLine small{display:block;color:#66756c}
+.cartActions{display:flex;align-items:center;gap:6px}
+.cartActions button{padding:5px 10px}
+.total{font-size:20px;font-weight:800;text-align:right;margin:14px 0}
+.formGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:block;font-weight:650;font-size:14px}
+input,select,textarea{width:100%;margin-top:5px;border:1px solid #ccd9d0;border-radius:9px;padding:11px;background:#fff;color:var(--ink)}
+textarea{min-height:75px;resize:vertical}
+.full{grid-column:1/-1}
+.notice{font-size:13px;color:#64736a;line-height:1.6}
+.hidden{display:none!important}
+.adminBox{border:2px solid #b8d9c5}
+.adminRow{display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:9px;align-items:end;margin:10px 0}
+.adminProducts{display:grid;gap:8px}
+.adminProduct{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+footer{text-align:center;padding:24px;color:#607067;font-size:14px}
+@media(max-width:620px){.hero{padding:25px 18px}.heroArt{font-size:50px}.formGrid{grid-template-columns:1fr}.adminRow{grid-template-columns:1fr 1fr}.adminRow .wide{grid-column:1/-1}}
 </style>
 </head>
 <body>
+<div class="topline">সারা বাংলাদেশে ক্যাশ অন ডেলিভারি • অর্ডার করতে WhatsApp: 01787532742</div>
 <header>
- <div class="top">সারা বাংলাদেশে ক্যাশ অন ডেলিভারি • অর্ডার করতে কল করুন: 01XXXXXXXXX</div>
- <div class="nav">
-  <div class="brand">🛍️ পাশে আছি ডট কম<small>আপনার বিশ্বস্ত অনলাইন শপ</small></div>
-  <div class="search"><input id="search" placeholder="আপনার পছন্দের পণ্য খুঁজুন..." oninput="renderProducts()"><button onclick="renderProducts()">খুঁজুন</button></div>
-  <button class="secondary" onclick="document.getElementById('cart').scrollIntoView()">🛒 কার্ট <b id="cartCount">0</b></button>
-  <button class="secondary" onclick="document.getElementById('admin').scrollIntoView()">অ্যাডমিন</button>
- </div>
+  <div><div class="brand">🛍️ পাশে আছি ডট কম</div><small>আপনার বিশ্বস্ত অনলাইন শপ</small></div>
+  <nav>
+    <button class="secondary" onclick="scrollToId('products')">পণ্য দেখুন</button>
+    <button onclick="scrollToId('cart')">🛒 কার্ট <span id="cartCount">0</span></button>
+    <button onclick="adminAccess()">অ্যাডমিন</button>
+  </nav>
 </header>
 <main>
- <section class="hero">
-  <div><h1>আপনার প্রয়োজন, আমাদের দায়িত্ব</h1><p>ঘরে বসেই পছন্দের পণ্য অর্ডার করুন। সহজ অর্ডার, যত্নসহকারে ডেলিভারি।</p><button class="btn" onclick="document.getElementById('shop').scrollIntoView()">কেনাকাটা শুরু করুন</button></div>
-  <div class="hero-icon">📦🛍️</div>
- </section>
- <div class="section-head"><h2>ক্যাটাগরি</h2></div>
- <div class="categories" id="categories">
-  <button class="chip active" onclick="setCategory('সব')">সব পণ্য</button>
-  <button class="chip" onclick="setCategory('ইলেকট্রনিক্স')">📱 ইলেকট্রনিক্স</button>
-  <button class="chip" onclick="setCategory('ফ্যাশন')">👕 ফ্যাশন</button>
-  <button class="chip" onclick="setCategory('ঘর')">🏠 ঘরের জিনিস</button>
-  <button class="chip" onclick="setCategory('অন্যান্য')">🎁 অন্যান্য</button>
- </div>
- <section id="shop">
-  <div class="section-head"><h2>জনপ্রিয় পণ্য</h2><span class="muted">নমুনা পণ্য</span></div>
-  <div class="products" id="products"></div>
- </section>
- <section class="panel" id="cart"><h2>🛒 আপনার কার্ট</h2><div id="cartItems" class="muted">এখনো কোনো পণ্য যোগ করা হয়নি।</div><h3 id="total">মোট: ৳০</h3></section>
- <section class="panel"><h2>📋 অর্ডার সম্পন্ন করুন</h2>
-  <form id="checkout">
-   <div class="row"><label class="field">পুরো নাম *<input required name="name" placeholder="আপনার নাম"></label><label class="field">মোবাইল নম্বর *<input required name="phone" inputmode="tel" placeholder="01XXXXXXXXX"></label></div>
-   <label class="field">সম্পূর্ণ ঠিকানা *<textarea required name="address" rows="2" placeholder="গ্রাম, ইউনিয়ন, থানা, জেলা"></textarea></label>
-   <label class="field">অর্ডার সম্পর্কে অতিরিক্ত তথ্য<textarea name="note" rows="2" placeholder="ঐচ্ছিক"></textarea></label>
-   <button class="btn" type="submit" style="border-radius:9px">অর্ডার নিশ্চিত করুন</button>
-   <p class="muted">এটি একটি ডেমো: অর্ডার এই ব্রাউজারেই সংরক্ষিত হবে, সরাসরি দোকানে পাঠানো হবে না।</p>
-  </form>
- </section>
- <section class="panel admin" id="admin"><h2>⚙️ অ্যাডমিন প্যানেল (ডেমো)</h2>
-  <p class="muted">এখান থেকে নমুনা পণ্য যোগ করতে এবং এই ব্রাউজারে জমা হওয়া অর্ডার দেখতে পারবেন। এটি এখনো পাসওয়ার্ড-সুরক্ষিত বা অনলাইন সার্ভারের সঙ্গে যুক্ত নয়।</p>
-  <h3>নতুন পণ্য যোগ করুন</h3>
-  <form id="addProduct">
-   <div class="row"><label class="field">পণ্যের নাম<input required name="title" placeholder="যেমন: ওয়্যারলেস ইয়ারবাড"></label><label class="field">দাম (টাকা)<input required name="price" type="number" min="1" placeholder="৫০০"></label></div>
-   <div class="row"><label class="field">ক্যাটাগরি<select name="category"><option>ইলেকট্রনিক্স</option><option>ফ্যাশন</option><option>ঘর</option><option>অন্যান্য</option></select></label><label class="field">ইমোজি/ছবি চিহ্ন<input name="emoji" placeholder="🎧" value="🛍️"></label></div>
-   <button class="btn" type="submit" style="border-radius:9px">পণ্য যোগ করুন</button>
-  </form>
-  <h3>জমা হওয়া অর্ডার</h3><div id="orders" class="muted">এখনো কোনো অর্ডার নেই।</div>
- </section>
+  <section class="hero">
+    <div><h1>আপনার প্রয়োজন, আমাদের দায়িত্ব</h1><p>ঘরে বসেই পছন্দের পণ্য অর্ডার করুন। সহজ অর্ডার, যত্নসহকারে ডেলিভারি।</p><button onclick="scrollToId('products')">কেনাকাটা শুরু করুন</button></div>
+    <div class="heroArt">📦🛍️</div>
+  </section>
+
+  <section id="products">
+    <div class="sectionHead"><h2>জনপ্রিয় পণ্য</h2></div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <section class="panel" id="cart">
+    <h2>🛒 আপনার কার্ট</h2>
+    <div id="cartItems">এখনো কোনো পণ্য যোগ করা হয়নি।</div>
+    <div class="total" id="cartTotal">মোট: ৳০</div>
+  </section>
+
+  <section class="panel">
+    <h2>📋 অর্ডার সম্পন্ন করুন</h2>
+    <form id="orderForm">
+      <div class="formGrid">
+        <label>পুরো নাম *<input id="customerName" required autocomplete="name"></label>
+        <label>মোবাইল নম্বর *<input id="customerPhone" required inputmode="tel" autocomplete="tel"></label>
+        <label class="full">সম্পূর্ণ ঠিকানা *<textarea id="customerAddress" required autocomplete="street-address"></textarea></label>
+        <label class="full">অর্ডার সম্পর্কে অতিরিক্ত তথ্য<textarea id="customerNote"></textarea></label>
+      </div>
+      <p class="notice">অর্ডার নিশ্চিত করলে WhatsApp খুলবে এবং অর্ডারের বিবরণ তৈরি হবে। পাঠানোর আগে WhatsApp-এ Send চাপতে হবে।</p>
+      <button type="submit">WhatsApp-এ অর্ডার পাঠান</button>
+    </form>
+  </section>
+
+  <section class="panel adminBox hidden" id="adminPanel">
+    <div class="sectionHead"><h2>⚙️ অ্যাডমিন প্যানেল</h2><button class="secondary" onclick="closeAdmin()">বন্ধ করুন</button></div>
+    <h3>নতুন পণ্য যোগ করুন</h3>
+    <form id="productForm">
+      <div class="formGrid">
+        <label>পণ্যের নাম *<input id="pName" required></label>
+        <label>দাম (টাকা) *<input id="pPrice" type="number" min="1" required></label>
+        <label>ক্যাটাগরি<select id="pCategory"><option>ইলেকট্রনিক্স</option><option>ফ্যাশন</option><option>ঘরের জিনিস</option><option>অন্যান্য</option></select></label>
+        <label>ইমোজি<input id="pEmoji" value="🛍️" maxlength="8"></label>
+        <label class="full">ছবির লিংক (ঐচ্ছিক)<input id="pImage" type="url" placeholder="https://..."></label>
+      </div>
+      <p><button type="submit">পণ্য যোগ করুন</button></p>
+    </form>
+    <h3>বর্তমান পণ্য</h3>
+    <div id="adminProductList" class="adminProducts"></div>
+    <p class="notice">সতর্কতা: এটি GitHub Pages-এর ডেমো অ্যাডমিন। পণ্য শুধু এই ব্রাউজারের Local Storage-এ থাকে; অন্য ডিভাইসে বা অন্য ক্রেতার কাছে একইভাবে সিঙ্ক হবে না। এই PIN-ও প্রকৃত নিরাপত্তা নয়।</p>
+  </section>
 </main>
 <footer>© পাশে আছি ডট কম • আপনার পাশে, প্রতিদিন</footer>
+
 <script>
-let products=[
- {id:1,title:'ওয়্যারলেস ইয়ারবাড',price:850,category:'ইলেকট্রনিক্স',emoji:'🎧'},
- {id:2,title:'স্মার্ট ঘড়ি',price:1250,category:'ইলেকট্রনিক্স',emoji:'⌚'},
- {id:3,title:'ক্যাজুয়াল টি-শার্ট',price:450,category:'ফ্যাশন',emoji:'👕'},
- {id:4,title:'ব্যাকপ্যাক',price:790,category:'ফ্যাশন',emoji:'🎒'},
- {id:5,title:'টেবিল ল্যাম্প',price:620,category:'ঘর',emoji:'💡'},
- {id:6,title:'পানির বোতল',price:250,category:'ঘর',emoji:'🧴'},
- {id:7,title:'উপহারের সেট',price:550,category:'অন্যান্য',emoji:'🎁'},
- {id:8,title:'মোবাইল স্ট্যান্ড',price:180,category:'ইলেকট্রনিক্স',emoji:'📱'}
+const WHATSAPP_NUMBER = "8801787532742";
+// এটি কেবল ডেমো PIN; ওয়েবসাইটের কোড দেখা গেলে PIN-ও দেখা সম্ভব।
+const ADMIN_PIN = "2468";
+const defaultProducts = [
+ {id:1,name:"নমুনা পণ্য ১",price:350,category:"অন্যান্য",emoji:"🎁",image:""},
+ {id:2,name:"নমুনা পণ্য ২",price:550,category:"ফ্যাশন",emoji:"👕",image:""},
+ {id:3,name:"নমুনা পণ্য ৩",price:750,category:"ইলেকট্রনিক্স",emoji:"📱",image:""}
 ];
-let cart={},category='সব';
-function money(n){return '৳'+Number(n).toLocaleString('bn-BD')}
+let products = load("pasheachi_products", defaultProducts);
+let cart = [];
+let activeCategory = "সব পণ্য";
+function load(key, fallback){try{const x=localStorage.getItem(key);return x?JSON.parse(x):fallback}catch(e){return fallback}}
+function save(){localStorage.setItem("pasheachi_products",JSON.stringify(products))}
+function money(n){return "৳"+Number(n).toLocaleString("bn-BD")}
+function scrollToId(id){document.getElementById(id).scrollIntoView({behavior:"smooth"})}
+function renderFilters(){
+ const cats=["সব পণ্য","ইলেকট্রনিক্স","ফ্যাশন","ঘরের জিনিস","অন্যান্য"];
+ document.getElementById("filters").innerHTML=cats.map(c=>`<button class="${activeCategory===c?'active':''}" onclick="setCategory('${c}')">${c}</button>`).join("");
+}
+function setCategory(c){activeCategory=c;renderFilters();renderProducts()}
 function renderProducts(){
- let q=document.getElementById('search').value.toLowerCase();
- let list=products.filter(p=>(category==='সব'||p.category===category)&&p.title.toLowerCase().includes(q));
- document.getElementById('products').innerHTML=list.map(p=>`<article class="card"><div class="photo">${p.emoji||'🛍️'}</div><div class="info"><h3>${p.title}</h3><div class="muted">${p.category}</div><div class="price">${money(p.price)}</div><button class="btn" onclick="addCart(${p.id})">কার্টে যোগ করুন</button></div></article>`).join('')||'<p>কোনো পণ্য পাওয়া যায়নি।</p>';
+ const list=activeCategory==="সব পণ্য"?products:products.filter(p=>p.category===activeCategory);
+ const el=document.getElementById("productGrid");
+ el.innerHTML=list.length?list.map(p=>`<article class="product">${p.image?`<img src="${escapeAttr(p.image)}" alt="${escapeAttr(p.name)}" onerror="this.outerHTML='<div class=\\'placeholder\\'>${escapeAttr(p.emoji||"🛍️")}</div>'">`:`<div class="placeholder">${escapeHtml(p.emoji||"🛍️")}</div>`}<div class="productInfo"><h3>${escapeHtml(p.name)}</h3><div class="price">${money(p.price)}</div><button onclick="addToCart(${p.id})">কার্টে যোগ করুন</button></div></article>`).join(""):'<p>এখনো কোনো পণ্য যোগ করা হয়নি। অ্যাডমিন থেকে পণ্য যোগ করুন।</p>';
 }
-function setCategory(c){category=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x.textContent.includes(c)||(c==='সব'&&x.textContent.includes('সব'))));renderProducts()}
-function addCart(id){cart[id]=(cart[id]||0)+1;renderCart()}
+function addToCart(id){const p=products.find(x=>x.id===id);if(!p)return;const found=cart.find(x=>x.id===id);if(found)found.qty++;else cart.push({...p,qty:1});renderCart()}
+function changeQty(id,d){const item=cart.find(x=>x.id===id);if(!item)return;item.qty+=d;if(item.qty<=0)cart=cart.filter(x=>x.id!==id);renderCart()}
 function renderCart(){
- let entries=Object.entries(cart).filter(([id,n])=>n>0),total=0;
- document.getElementById('cartCount').textContent=entries.reduce((s,[id,n])=>s+n,0);
- document.getElementById('cartItems').innerHTML=entries.length?entries.map(([id,n])=>{let p=products.find(x=>x.id==id);total+=p.price*n;return `<div class="cartline"><span>${p.title} × ${n}</span><span>${money(p.price*n)} <button onclick="cart[${id}]--;renderCart()">−</button> <button onclick="addCart(${id})">+</button></span></div>`}).join(''):'এখনো কোনো পণ্য যোগ করা হয়নি।';
- document.getElementById('total').textContent='মোট: '+money(total);
+ document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);
+ document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>`<div class="cartLine"><div><strong>${escapeHtml(x.name)}</strong><small>${money(x.price)} × ${x.qty}</small></div><div class="cartActions"><button class="secondary" onclick="changeQty(${x.id},-1)">−</button><b>${x.qty}</b><button class="secondary" onclick="changeQty(${x.id},1)">+</button></div></div>`).join(""):"এখনো কোনো পণ্য যোগ করা হয়নি।";
+ const total=cart.reduce((s,x)=>s+x.price*x.qty,0);
+ document.getElementById("cartTotal").textContent="মোট: "+money(total);
 }
-document.getElementById('checkout').addEventListener('submit',e=>{
- e.preventDefault();if(!Object.keys(cart).length){alert('আগে কার্টে পণ্য যোগ করুন।');return}
- let f=new FormData(e.target),items=Object.entries(cart).map(([id,n])=>{let p=products.find(x=>x.id==id);return p.title+' × '+n}).join(', ');
- let order={name:f.get('name'),phone:f.get('phone'),address:f.get('address'),note:f.get('note'),items,total:Object.entries(cart).reduce((s,[id,n])=>s+products.find(x=>x.id==id).price*n,0)};
- let orders=JSON.parse(localStorage.getItem('pasheOrders')||'[]');orders.push(order);localStorage.setItem('pasheOrders',JSON.stringify(orders));
- alert('ডেমো অর্ডার সংরক্ষিত হয়েছে।');cart={};renderCart();e.target.reset();renderOrders();
+function adminAccess(){const pin=prompt("অ্যাডমিন PIN লিখুন (প্রাথমিক PIN: 2468)");if(pin===null)return;if(pin!==ADMIN_PIN){alert("PIN সঠিক নয়।");return}document.getElementById("adminPanel").classList.remove("hidden");renderAdmin();scrollToId("adminPanel")}
+function closeAdmin(){document.getElementById("adminPanel").classList.add("hidden")}
+function renderAdmin(){
+ document.getElementById("adminProductList").innerHTML=products.length?products.map(p=>`<div class="adminProduct"><span><b>${escapeHtml(p.name)}</b> — ${money(p.price)} <small>(${escapeHtml(p.category)})</small></span><button class="danger" onclick="deleteProduct(${p.id})">মুছুন</button></div>`).join(""):"কোনো পণ্য নেই।";
+}
+function deleteProduct(id){if(!confirm("এই পণ্যটি মুছবেন?"))return;products=products.filter(p=>p.id!==id);save();renderProducts();renderAdmin()}
+document.getElementById("productForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const p={id:Date.now(),name:document.getElementById("pName").value.trim(),price:Number(document.getElementById("pPrice").value),category:document.getElementById("pCategory").value,emoji:document.getElementById("pEmoji").value.trim()||"🛍️",image:document.getElementById("pImage").value.trim()};
+ if(!p.name||p.price<=0)return alert("সঠিক নাম ও দাম দিন।");
+ products.push(p);save();e.target.reset();document.getElementById("pEmoji").value="🛍️";renderProducts();renderAdmin();alert("পণ্য যোগ হয়েছে।");
 });
-document.getElementById('addProduct').addEventListener('submit',e=>{
- e.preventDefault();let f=new FormData(e.target);products.push({id:Date.now(),title:f.get('title'),price:Number(f.get('price')),category:f.get('category'),emoji:f.get('emoji')||'🛍️'});renderProducts();e.target.reset();alert('পণ্য যোগ হয়েছে (এই পেজ খোলা থাকা পর্যন্ত)।');
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ if(!cart.length){alert("আগে কার্টে পণ্য যোগ করুন।");scrollToId("products");return}
+ const name=document.getElementById("customerName").value.trim();
+ const phone=document.getElementById("customerPhone").value.trim();
+ const address=document.getElementById("customerAddress").value.trim();
+ const note=document.getElementById("customerNote").value.trim();
+ const lines=cart.map(x=>`• ${x.name} — ${x.qty} × ${money(x.price)} = ${money(x.qty*x.price)}`).join("\n");
+ const total=cart.reduce((s,x)=>s+x.price*x.qty,0);
+ const msg=`নতুন অর্ডার — পাশে আছি ডট কম\n\nনাম: ${name}\nমোবাইল: ${phone}\nঠিকানা: ${address}\n\nপণ্যের বিবরণ:\n${lines}\n\nমোট: ${money(total)}\nঅতিরিক্ত তথ্য: ${note||"নেই"}`;
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
 });
-function renderOrders(){let o=JSON.parse(localStorage.getItem('pasheOrders')||'[]');document.getElementById('orders').innerHTML=o.length?o.map((x,i)=>`<div class="cartline"><span><b>অর্ডার ${i+1}: ${x.name}</b><br>${x.phone} • ${x.address}<br>${x.items}</span><b>${money(x.total)}</b></div>`).join(''):'এখনো কোনো অর্ডার নেই।'}
-renderProducts();renderCart();renderOrders();
-</script>Update websi
-</body></html>
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function escapeAttr(s){return escapeHtml(s)}
+renderFilters();renderProducts();renderCart();
+</script>
+</body>
+</html>
