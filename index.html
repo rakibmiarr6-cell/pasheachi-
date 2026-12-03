@@ -119,4 +119,4 @@ document.getElementById('addProduct').addEventListener('submit',e=>{
 function renderOrders(){let o=JSON.parse(localStorage.getItem('pasheOrders')||'[]');document.getElementById('orders').innerHTML=o.length?o.map((x,i)=>`<div class="cartline"><span><b>অর্ডার ${i+1}: ${x.name}</b><br>${x.phone} • ${x.address}<br>${x.items}</span><b>${money(x.total)}</b></div>`).join(''):'এখনো কোনো অর্ডার নেই।'}
 renderProducts();renderCart();renderOrders();
 </script>
-</body></html>
+</body></html>ham
